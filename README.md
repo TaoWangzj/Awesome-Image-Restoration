@@ -7,6 +7,10 @@
 
 
 ![Taxonomy of Image Restoration](assets/images/taxonomy.png)
+## Deep Image Restoration: A Survey
+
+
+[Tao Wang](https://scholar.google.com/citations?user=TsDufoMAAAAJ&hl=en), [Ruoyan Zhu](), [Kaihao Zhang](https://scholar.google.com/citations?user=eqwDXdMAAAAJ&hl=en), [Jinshan Pan](https://scholar.google.com/citations?user=CMsNjGIAAAAJ&hl=en&oi=ao), [Shangchen Zhou](https://scholar.google.com/citations?user=suaDwBQAAAAJ&hl=en&oi=ao), [Tong Lu](https://scholar.google.com/citations?user=mgqhQGkAAAAJ&hl=en), [Wei Liu](https://scholar.google.com/citations?user=AjxoEpIAAAAJ&hl=en), [Liang Wang](https://scholar.google.com/citations?user=8kzzUboAAAAJ&hl=en)
 
 ## 🔥 News
 
