@@ -6,7 +6,7 @@
 </div>
 
 
-![Taxonomy of Image Restoration](assets/images/taxonomy.png)
+![Taxonomy of Image Restoration](assets/images/taxonomy.svg)
 ## Deep Image Restoration: A Survey
 
 
@@ -22,7 +22,7 @@ Welcome to the official repository for our survey paper, **"Deep Image Restorati
 
 Image restoration is a fundamental problem in computer vision, aiming to recover high-quality images from degraded observations. The advent of deep learning has revolutionized this field, with a rapidly growing number of publications in top conferences. While several surveys have explored specific IR tasks or architectures, this work provides a unified and comprehensive review of over **1,500** papers, covering a wide range of restoration tasks, diverse architectures (CNNs, GANs, Transformers, Diffusion Models, and Mamba-based models), learning paradigms, datasets, and evaluation protocols.
 
-![Milestones in Image Restoration Techniques](assets/images/technique_milestones.png)
+![Milestones in Image Restoration Techniques](assets/images/technique_milestones.svg)
 
 This survey presents a comprehensive review of recent progress in deep learning-based image restoration. Our key contributions are:
 
