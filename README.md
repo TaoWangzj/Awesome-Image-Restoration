@@ -13,7 +13,7 @@
 [Tao Wang](https://scholar.google.com/citations?user=TsDufoMAAAAJ&hl=en), [Ruoyan Zhu](), [Kaihao Zhang](https://scholar.google.com/citations?user=eqwDXdMAAAAJ&hl=en), [Jinshan Pan](https://scholar.google.com/citations?user=CMsNjGIAAAAJ&hl=en&oi=ao), [Shangchen Zhou](https://scholar.google.com/citations?user=suaDwBQAAAAJ&hl=en&oi=ao), [Tong Lu](https://scholar.google.com/citations?user=mgqhQGkAAAAJ&hl=en), [Wei Liu](https://scholar.google.com/citations?user=AjxoEpIAAAAJ&hl=en), [Liang Wang](https://scholar.google.com/citations?user=8kzzUboAAAAJ&hl=en)
 
 ## 🔥 News
-
+- **2026.12**: 🎉🎉🎉 Our survey paper was accepted by TPAMI. 
 - **2025.8**: 🎉🎉🎉 We have released this repository to accompany our survey. We have already cataloged over **1,500** papers and will be gradually adding them here.
 
 
